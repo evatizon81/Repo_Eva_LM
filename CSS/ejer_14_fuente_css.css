@@ -1,27 +1,56 @@
 body{
-   font-family: verdana;
-   background-color:white;
-   paddin:20px 
+   font-family: verdana
+ 
 }
 
-.importante,enlaces de interés,recuerda{
-     background-color:antiquewhite;
-     border-style:solid;
-     border width: 2px;
-     padding: 15px;
-     margin-botton: 20px;
-     margin-left: auto;
-     margin-right:auto;
+div{
+    background-color:antiquewhite;
+    padding: 20px;
+    margin: 25px auto;
+    border: 2px solid;
+    box-sizing: border-box;
 }
-h3 {
-    text align: center;
-    margin-top: 0;
-    margin-botton: 15px;
+
+
+h3{
+    align:center;
 }
+
+
+
+.importante{
+            border-color:#e91e63;
+            width:50%;
+            text-align:left;           
+
+}
+
 .importante h3{
-    color: #e91e63;
+    color:#e91e63;
 }
-.importante p{
-    text-align:lefth;
-    
+
+
+
+
+.enlaces{
+            border-color: #607D8B;
+            width:60%;
 }
+
+.enlaces h3{
+    color: #607D8B;
+}
+
+.enlaces em {
+            color:purple;
+            font-style:normal;
+            font-weight:bold;
+}
+
+
+
+.recuerda{
+            color: #03A9F4;
+
+}
+
